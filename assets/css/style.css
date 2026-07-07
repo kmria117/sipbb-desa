@@ -1,0 +1,57 @@
+/* Menggunakan Font Plus Jakarta Sans */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #F8F8F6;
+    color: #374151;
+}
+
+/* Sidebar Styling */
+.sidebar {
+    background-color: #ffffff;
+    border-right: 1px solid #E5E7EB;
+    min-height: 100vh;
+}
+
+.sidebar .nav-link {
+    color: #374151;
+    border-radius: 12px;
+    margin: 4px 15px;
+    padding: 10px 15px;
+    font-weight: 500;
+}
+
+.sidebar .nav-link.active, .sidebar .nav-link:hover {
+    background-color: #6B8E7A;
+    color: #ffffff !important;
+}
+
+/* Components Styling */
+.card {
+    background: #FFFFFF;
+    border: 1px solid #E5E7EB;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,.05);
+}
+
+.btn-primary {
+    background-color: #6B8E7A;
+    border-color: #6B8E7A;
+    border-radius: 12px;
+}
+
+.btn-primary:hover {
+    background-color: #577563;
+    border-color: #577563;
+}
+
+.form-control, .form-select {
+    border-radius: 12px;
+    border-color: #E5E7EB;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: #6B8E7A;
+    box-shadow: 0 0 0 0.25rem rgba(107, 142, 122, 0.25);
+}
